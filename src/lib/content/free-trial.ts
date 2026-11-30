@@ -81,4 +81,4 @@ export const freeTrialFeaturedReviewIds = [
   "gr-angela-crosbie",
 ] as const;
 
-export const freeTrialOgImage = portfolioSrc("BEFORE AND AFTER DIGITIZING.png");
+export const freeTrialOgImage = portfolioSrc("BEFORE AND AFTER DIGITIZING.jpg");

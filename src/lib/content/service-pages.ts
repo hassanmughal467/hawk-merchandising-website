@@ -38,7 +38,7 @@ export const servicePages: Record<string, ServicePageContent> = {
     subtitle:
       "Hawk Merchandising converts your artwork into stitch-ready files tuned for your garment, fabric, and machine—not generic auto-fill presets.",
     ogImage: {
-      src: portfolioSrc("BEFORE AND AFTER DIGITIZING.png"),
+      src: portfolioSrc("BEFORE AND AFTER DIGITIZING.jpg"),
       alt: "Before and after embroidery digitizing sample from Hawk Merchandising",
     },
     overview:
@@ -73,7 +73,6 @@ export const servicePages: Record<string, ServicePageContent> = {
     ],
     relatedLinks: [
       { href: "/portfolio?category=embroidery-digitizing", label: "View digitizing portfolio" },
-      { href: "/portfolio/videos", label: "Watch production videos" },
     ],
     portfolioCategory: "embroidery-digitizing",
   },
@@ -198,7 +197,7 @@ export const servicePages: Record<string, ServicePageContent> = {
     subtitle:
       "When thread count limits your logo, woven construction delivers crisp type, gradients, and small elements at patch scale.",
     ogImage: {
-      src: portfolioSrc("woven patch program.png"),
+      src: portfolioSrc("woven patch program.jpg"),
       alt: "Woven patch program sample from Hawk Merchandising",
     },
     overview: `Woven patches excel where embroidery thread cannot hold fine type, gradients, or micro detail. We prepare weave-ready artwork with realistic color breaks and sizing for uniform programs, team marks, and retail patches—delivered with revision support until your vendor sample is approved. Production is ${patchesTurnaround}.`,
@@ -249,7 +248,7 @@ export const servicePages: Record<string, ServicePageContent> = {
     subtitle:
       "Molded patch programs need precise color breaks and layer separation—we deliver vector masters your PVC factory can run.",
     ogImage: {
-      src: portfolioSrc("custom PVC patch.png"),
+      src: portfolioSrc("custom PVC patch.jpg"),
       alt: "Custom PVC patch sample from Hawk Merchandising",
     },
     overview: `PVC and rubber-style patches require precise layer separation and color breaks for molding. We deliver vector masters with dimension, outline weights, and Pantone-matched colors within your vendor's production limits—plus revision support until sampling succeeds. Production is ${patchesTurnaround}.`,
@@ -285,7 +284,7 @@ export const servicePages: Record<string, ServicePageContent> = {
     ],
     relatedLinks: [
       { href: "/vector-art-conversion", label: "Vector art conversion" },
-      { href: "/portfolio/videos", label: "Patch production videos" },
+      { href: "/portfolio?category=custom-patches", label: "View patch portfolio" },
     ],
     portfolioCategory: "custom-patches",
   },
@@ -349,7 +348,7 @@ export const servicePages: Record<string, ServicePageContent> = {
     subtitle:
       "Structured, unstructured, and trucker caps digitized with registration and density tuned for real cap frames—not flat-garment presets.",
     ogImage: {
-      src: portfolioSrc("Structured Cap Logo.png"),
+      src: portfolioSrc("Structured Cap Logo.jpg"),
       alt: "Structured cap embroidery digitizing sample from Hawk Merchandising",
     },
     overview:
@@ -407,7 +406,7 @@ export const servicePages: Record<string, ServicePageContent> = {
     subtitle:
       "Foam-backed embroidery engineered for caps, polos, and jackets—raised elements with satin borders that hold shape on the machine.",
     ogImage: {
-      src: portfolioSrc("3D puff cap embroidery.png"),
+      src: portfolioSrc("3D puff cap embroidery.jpg"),
       alt: "3D puff cap embroidery digitizing sample from Hawk Merchandising",
     },
     overview:
@@ -449,7 +448,6 @@ export const servicePages: Record<string, ServicePageContent> = {
     relatedLinks: [
       { href: "/cap-digitizing", label: "Cap digitizing" },
       { href: "/embroidery-digitizing", label: "Embroidery digitizing" },
-      { href: "/portfolio/videos", label: "Watch puff production" },
     ],
     portfolioCategory: "embroidery-digitizing",
   },
@@ -465,7 +463,7 @@ export const servicePages: Record<string, ServicePageContent> = {
     subtitle:
       "Full back marks, team names, and large-fill logos digitized with stable underlay and sequencing for outerwear fabrics.",
     ogImage: {
-      src: portfolioSrc("Team Jacket Full Back.png"),
+      src: portfolioSrc("Team Jacket Full Back.jpg"),
       alt: "Team jacket back embroidery digitizing sample from Hawk Merchandising",
     },
     overview:
@@ -579,7 +577,7 @@ export const servicePages: Record<string, ServicePageContent> = {
     subtitle:
       "Deboss, emboss, and heat-seal leather patch artwork engineered for bags, hats, denim, and outerwear branding.",
     ogImage: {
-      src: portfolioSrc("Premium Leather Deboss Patch.png"),
+      src: portfolioSrc("Premium Leather Deboss Patch.jpg"),
       alt: "Premium leather deboss patch sample from Hawk Merchandising",
     },
     overview: `Leather patches add premium tactile branding to bags, hats, denim, and outerwear. We prepare deboss and emboss-ready artwork with correct line weights, clear space, and sizing your leather vendor expects—delivered with revision support until your sample is approved. Production is ${patchesTurnaround}.`,
